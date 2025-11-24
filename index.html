@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container1">
+        <h1>Controlador de Gastos Online</h1>
+        <div class="container2">
+        <button id="filtrar">Filtrar por:</button>
+            <select name="seletor" id="seletor">
+                <option value="Produtos de limpeza" id="limpeza">Produtos de limpeza</option>
+                <option value="Alimento">Alimento</option>
+                <option value="Entretenimento/Lazer">Entretenimento/Lazer</option>
+                <option value="Transporte">Transporte</option>
+            </select>
+        <button id="botaoRemoverFiltros">Remover filtros</button>
+        <button id="limpar">Limpar armazenamento</button>
+        </div>
+        </div>
+    </header>
+    <main id="principal">
+        <div class="container4">
+        <input type="text" placeholder="Digite o tipo da despesa..." id="tipo">
+        <input type="number" placeholder="Digite o valor..." id="preço">
+        <select name="categoria" id="categoria">
+            <label for="categoria">Selecione a categoria</label>
+            <option value="Produtos de limpeza" id="limpeza">Produtos de limpeza</option>
+            <option value="Alimento" id="alimento">Alimento</option>
+            <option value="Entretenimento/Lazer">Entretenimento/Lazer</option>
+            <option value="Transporte">Transporte</option>
+        </select>
+        <button id="botaoAdicionar">Adicionar despesa</button><br>
+        </div>
+        <br><div class="container3">
+            <ul id="despesas"></ul>
+        </div>
+    </main>
+    <footer>
+        <p id="total"></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

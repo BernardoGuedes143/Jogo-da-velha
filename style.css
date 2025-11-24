@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 10;
+    padding: 0;
+}
+
+:root{
+    --cor-principal:#F09673;
+    --cor-secundaria:#7C633B;
+    --cor-terciaria: #F0DE73;
+    --cor-4:#F5DFB8;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    background-color: var(--cor-principal);
+    color: var(--cor-secundaria);
+}
+
+main{
+    background-color: var(--cor-terciaria);
+    margin: 0 10%;
+    padding: 2% 0;
+    border-radius: 5%;
+}
+
+.container1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#botaoAdicionar{
+    height: 55px;
+}
+
+button {
+    height: 40px;
+    width: 120px;
+    font-family: "Raleway", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+    color: var(--cor-secundaria);
+}
+
+
+.container2 {
+    display: flex;
+    justify-content: end;
+    padding: 0;
+    height: 30px;
+    gap: 20px;
+
+}
+
+
+input {
+    font-family: "Raleway", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    height: 40px;
+    color: var(--cor-secundaria);
+    font-weight: 800;
+    padding: 0 1%;
+}
+
+select {
+    height: 40px;
+    color: var(--cor-secundaria);
+    font-weight: 800;
+}
+
+.container4 {
+    margin: 3%;
+    margin-left: 32%;
+    gap: 20px;
+}
+
+ul {
+    text-align: center;
+    margin: 0% 10%;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+li {
+    padding: 1% 0;
+    text-transform: capitalize;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--cor-4);
+    border-radius: 10%;
+}
+
+footer {
+    text-align: center;
+    font-weight: 800;
+}
